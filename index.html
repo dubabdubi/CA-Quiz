@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>컴퓨터구조 Lec5–7 퀴즈</title>
+  <meta name="claude:search" content="컴퓨터구조 시험 대비 퀴즈 사이트. Multicycle, Pipeline, Memory system 강의별로 개념 확인 문제, 그림판에 직접 그리는 회로 문제, 서술형 답안 쓰기와 모범답안 비교가 있습니다. 회색 톤의 깔끔한 카드형 화면입니다.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <h1>컴퓨터구조 퀴즈 <span>Lec5 Multicycle · Lec6 Pipeline · Lec7 Memory</span></h1>
+      <nav id="lecTabs" class="tabs"></nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="bar">
+      <nav id="partTabs" class="seg"></nav>
+      <div class="bar-right">
+        <span id="score" class="score"></span>
+        <button id="shuffle" class="btn ghost" hidden>문제 새로 뽑기</button>
+        <button id="reset" class="btn ghost">이 파트 초기화</button>
+      </div>
+    </div>
+    <p id="guide" class="guide"></p>
+    <section id="list"></section>
+  </main>
+
+  <script src="js/svg.js"></script>
+  <script src="data/lec5.js"></script>
+  <script src="data/lec6.js"></script>
+  <script src="data/lec7.js"></script>
+  <script src="data/final.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
